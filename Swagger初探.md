@@ -26,10 +26,10 @@
 - Swagger Editor工程
 
 
-####开启Swagger服务
+####开启Swagger服务(Editor同UI)
 
 ``` python
- cd ~\Swagger(UI|Editor)
+ cd ~\SwaggerUI
  http-server -p 9000
 ```
 好了现在可以使用浏览器愉快的访问你的Swagger服务了
