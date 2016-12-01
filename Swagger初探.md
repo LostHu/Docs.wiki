@@ -12,12 +12,10 @@
 > - [Swagger Codegen](https://github.com/swagger-api/swagger-codegen)一个模板驱动引擎，通过分析用户Swagger资源声明以各种语言生成客户端代码（本文不作讨论）
 
 ####界面
-Swagger UI
-![](blob:https://maxiang.io/abad4656-c5ad-4f95-8e97-985041cce7ce)
-![Alt text](./1480579780639.png)
+![Swagger UI](https://github.com/LostHu/Docs/blob/master/SwaggerUI.png)
+![](https://github.com/LostHu/Docs/blob/master/SwaggerUI2.png)
 
-
-Swagger Editor![Alt text](./1480566290742.png)
+![Swagger Editor](https://github.com/LostHu/Docs/blob/master/SwaggerEditor.png)
 
 ####OSX环境搭建
 本文主要基于OSX环境，首先需要安装Node.js包括npm环境，下载Swagger工程
