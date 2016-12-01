@@ -63,6 +63,7 @@ Editor和UI都支持解析在线文件，所以我们使用GitHub管理，优点
 >使用Chrome打开Swagger Editor进行编辑的时候发现输入中文会错乱，会将键盘输入的字母也check进去，最新的Chrome 54也没有解决
 	
 >解决方法：使用非Chrome浏览器，IE和Safari没有问题
+
 #####2. UI和Editor配合使用
 需求：Editor->编辑->刷新UI，首先发现Editor无法保存编辑的Yaml文档，即使在配置文件中/config/defaults.json设置：
 
