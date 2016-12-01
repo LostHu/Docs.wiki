@@ -12,7 +12,8 @@
 > - [Swagger Codegen](https://github.com/swagger-api/swagger-codegen)一个模板驱动引擎，通过分析用户Swagger资源声明以各种语言生成客户端代码（本文不作讨论）
 
 ####界面
-Swagger UI![SwaggerUI](./1480564924850.png)
+Swagger UI
+evernotecid://A104544D-DD37-4DCA-AC73-AED3BC4B7BCA/ENNote/p544?hash=66976841a77daadfeeffe56d7ab40dfd
 ![Alt text](./1480579780639.png)
 
 
